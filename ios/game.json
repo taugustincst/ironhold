@@ -4,6 +4,7 @@
   "audio": "ambient",
   "edgeToEdge": true,
   "keepAwake": false,
+  "enlargeOnPad": true,
   "store": {
     "bridge": "AndroidBilling",
     "pageProduct": "full_unlock",
